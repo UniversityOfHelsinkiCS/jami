@@ -1,4 +1,4 @@
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 
 ENV TZ="Europe/Helsinki"
 
@@ -18,7 +18,7 @@ COPY src ./src
 RUN npm run build
 
 
-FROM node:24-alpine
+FROM node:26-alpine
 
 ENV TZ="Europe/Helsinki"
 
