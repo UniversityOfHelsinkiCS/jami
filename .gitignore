@@ -28,6 +28,7 @@ backups
 **/.gemini
 **/.cursor
 **/.specstory
+**/.vitest
 
 MEMORY.md
 CLAUDE.md
