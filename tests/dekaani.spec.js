@@ -21,7 +21,6 @@ describe.concurrent('Dekaani', () => {
       'MH20_003',
       'T920102',
     ].forEach((programme) => {
-      console.log('wtf')
       expect(access[programme].read).toBe(true)
       expect(access[programme].write).toBeFalsy()
       expect(access[programme].admin).toBeFalsy()
