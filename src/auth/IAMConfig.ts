@@ -109,7 +109,7 @@ const joryMap: Record<string, string | string[]> = {
   'hy-mmtdk-agere-jory': '800-M002',
   'hy-mmtdk-for-jory': '800-M003',
   'hy-mmtdk-food-jory': '800-M004',
-  'hy-mmtdk-hnfb-jory': '800-M005',
+  'hy-mmtdk-nutr-jory': '800-M005',
   'hy-mmtdk-ekm-jory': '800-M006',
   'hy-mmtdk-mmb-jory': '800-M007',
   'hy-mmtdk-stech-jory': '800-M011',
