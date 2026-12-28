@@ -43,8 +43,8 @@
     "vitest": "5.1.2"
   },
   "dependencies": {
-    "@sentry/node": "10.65.0",
-    "@sentry/profiling-node": "10.65.0",
+    "@sentry/node": "11.29.0",
+    "@sentry/profiling-node": "11.29.0",
     "axios": "1.22.0",
     "dotenv": "16.6.1",
     "express": "4.22.3",
